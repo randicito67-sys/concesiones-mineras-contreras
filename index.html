@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Consultas de Concesiones Mineras Contreras</title>
+<meta name="claude:search" content="Tablero de concesiones mineras con hectáreas, estado, titular, fechas, costo estimado y explicación en palabras simples de cada situación. Incluye los pasos para presentar un petitorio. Encabezado oscuro con detalles dorados.">
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light;--bg:#f2f1ee;--card:#fff;--ink:#1b2329;--mut:#5b666d;--line:#dcd8d0;--oro:#8d6212;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#101518;--card:#1a2227;--ink:#eceae5;--mut:#a3adb3;--line:#313c43;--oro:#e0b04e}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#101518;--card:#1a2227;--ink:#eceae5;--mut:#a3adb3;--line:#313c43;--oro:#e0b04e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Archivo,system-ui,sans-serif}
+.w{max-width:920px;margin:auto}main{padding:0 18px 56px}a{color:inherit}.mut{color:var(--mut)}p{margin:6px 0}
+header{background:linear-gradient(#111a21,#2a2521);color:#f4f1ea;padding:40px 18px 0;text-align:center}header svg{display:block;width:100%;max-width:920px;height:auto;margin:20px auto 0}
+h1{margin:0 0 8px;font-size:clamp(1.1rem,4vw,1.5rem);font-weight:500}.jefe{display:block;font-size:clamp(2.2rem,8vw,3.6rem);font-weight:900;font-stretch:118%;text-transform:uppercase;line-height:1.1;color:#e8b84e}
+.tot{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:24px}.tot div{border:1px solid rgba(232,184,78,.35);border-radius:10px;padding:12px 6px;font-size:.9rem}.tot b{display:block;font-size:1.8rem;color:#e8b84e}
+.cinta{height:4px;background:#c9972f}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:4px;overflow-x:auto;background:#111a21;padding:8px 12px}nav a{color:#f4f1ea;white-space:nowrap;text-decoration:none;padding:6px 12px;border-radius:6px;font-weight:600;margin:auto}nav a:hover{background:#c9972f;color:#111a21}
+h2{margin:44px 0 14px;font-size:1.3rem;font-weight:800}h2::after{content:"";display:block;width:44px;height:4px;background:#c9972f;margin-top:6px}h2[id]{scroll-margin-top:70px}h3{margin:0;font-size:1.25rem}
+#resumen{background:var(--card);border:1px solid var(--line);border-left:5px solid #c9972f;border-radius:10px;padding:16px;font-weight:600;margin-top:24px}
+.bar{display:flex;height:16px;border-radius:8px;overflow:hidden;background:var(--line)}.leg{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px}.leg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--c)}
+article,.dec,.ing a,details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+article{border-left:6px solid var(--c);margin-bottom:16px}.head{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}.tag{display:inline-block;margin-top:4px;font-size:.9rem;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(5,12px);gap:3px;align-content:start}.grid i{height:12px;border-radius:2px;background:var(--c)}
+.ver{font-size:1.1rem;font-weight:800;margin-top:12px}dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;border-top:1px solid var(--line);padding-top:14px}dt{color:var(--mut);font-size:.85rem}dd{margin:0;font-weight:600}.sig{font-weight:600;color:var(--oro)}
+table{width:100%;min-width:620px;border-collapse:collapse;background:var(--card)}th,td{border-bottom:1px solid var(--line);padding:11px;text-align:left;vertical-align:top}th{background:#111a21;color:#e8b84e}
+.ing{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.ing a{display:block;text-decoration:none}.ing a:hover{border-color:#c9972f}.ing b,.dec b{display:block;margin-bottom:4px}
+.calc{background:#111a21;color:#f4f1ea;border-radius:12px;padding:20px;margin:22px 0}.calc input{width:100%;accent-color:#c9972f}.calc b{display:block;font-size:1.8rem;color:#e8b84e}details{margin-bottom:8px;padding:14px 18px}summary{cursor:pointer;font-weight:700}
+ol{list-style:none;padding:0;counter-reset:p}ol li{counter-increment:p;position:relative;padding:4px 0 18px 48px}ol li::before{content:counter(p);position:absolute;left:0;top:2px;width:32px;height:32px;border-radius:50%;background:#c9972f;color:#111a21;font-weight:800;display:grid;place-items:center}ol li:not(:last-child)::after{content:"";position:absolute;left:15px;top:36px;bottom:2px;width:2px;background:var(--line)}
+input,select,textarea,button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 12px}button{cursor:pointer;font-weight:700}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.tools input{flex:1;min-width:160px}dialog{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;width:min(520px,94vw)}dialog label{display:block;margin-bottom:8px}dialog label>*{display:block;width:100%}
+#portada{position:fixed;inset:0;z-index:20;overflow:auto;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:24px 20px 48px;text-align:center;color:#f4f1ea;background:#1d120b;transition:transform 1.2s ease-in,opacity 1.2s ease-in,visibility 1.2s;transform-origin:50% 55%}#portada.fuera{transform:scale(2.4);opacity:0;visibility:hidden}
+#portada>*{position:relative}#portada .socavon{position:absolute;inset:0;width:100%;height:100%}#portada::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,#090604 70%)}#portada h2,#portada p,#portada button{z-index:1}#portada h2{margin:0;font-size:clamp(1.2rem,5vw,1.8rem);font-weight:500;max-width:520px}#portada h2::after{display:none}
+#portada button{background:#e8b84e;color:#17110d;border:0;border-radius:40px;padding:13px 32px;margin-top:14px}
+.farol{filter:drop-shadow(0 0 14px #ffb52e)}.vagon{transform:translate(200px,560px) scale(.7)}
+@media(prefers-reduced-motion:no-preference){.farol{animation:titila 1.5s ease-in-out infinite alternate}.vagon{animation:acerca 7s ease-in infinite}.carro{animation:rodar 8s ease-in-out infinite alternate}.rueda{stroke-dasharray:6 4.5;animation:gira .8s linear infinite}}
+@keyframes titila{to{opacity:.55}}@keyframes acerca{0%{transform:translate(200px,490px) scale(.2);opacity:0}15%,80%{opacity:1}100%{transform:translate(200px,610px) scale(.95);opacity:0}}@keyframes rodar{from{transform:translateX(-60px)}to{transform:translateX(200px)}}@keyframes gira{to{stroke-dashoffset:21}}
+@media print{#portada,nav,.tools,.calc,article button{display:none!important}*{animation:none!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}article,.dec,tr{break-inside:avoid}}
+
+@media screen and (prefers-reduced-motion:no-preference){
+.ve{opacity:0;transform:translateY(34px)}.ve.ya{opacity:1;transform:none;transition:opacity .7s,transform .7s}
+header h1,.tot div{animation:entra .8s both}.tot div:nth-child(2){animation-delay:.2s}.tot div:nth-child(3){animation-delay:.4s}
+.jefe{background:linear-gradient(100deg,#c9972f 30%,#fff1bd 50%,#c9972f 70%) 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:oro 4s linear infinite}
+.cinta{background:linear-gradient(90deg,#8d6212,#ffe39a,#8d6212) 0/220px 100%;animation:corre 2s linear infinite}
+.bar span{animation:crece 1.4s both;transform-origin:left}.grid i{animation:piedra .5s both}.grid i:nth-child(even){animation-delay:.25s}
+article.ya:hover,.ing a.ya:hover{transform:translateY(-5px);box-shadow:0 10px 24px rgba(0,0,0,.18)}ol li::before{animation:late 2.4s infinite}#portada button{animation:late 1.8s infinite}progress{transition:all .4s}}
+@keyframes entra{from{opacity:0;transform:translateY(24px)}}@keyframes oro{to{background-position:-250% 0}}@keyframes corre{to{background-position:220px 0}}@keyframes crece{from{transform:scaleX(0)}}@keyframes piedra{from{opacity:0;transform:scale(0)}}@keyframes late{50%{box-shadow:0 0 0 9px rgba(232,184,78,.25)}}
+
+section[hidden]{display:none}nav a[aria-current]{background:#e8b84e;color:#111a21}
+main h2{color:#fff1c9;padding:16px 20px;border-radius:12px;background:linear-gradient(115deg,transparent 42%,rgba(232,184,78,.55) 50%,transparent 58%) 0 0/300% 100%,linear-gradient(160deg,#3b2a1d,#17212a 70%);box-shadow:inset 0 -5px 0 #c9972f}main h2::after{display:none}
+header{position:relative;overflow:hidden;background:linear-gradient(#0b1220,#1f3143 45%,#7a4d33 85%,#c58a45)}header>*{position:relative}
+header::before{content:"";position:absolute;inset:0;background:radial-gradient(1.5px 1.5px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 90px 80px,#ffe9a8,transparent),radial-gradient(1.5px 1.5px at 150px 20px,#fff,transparent);background-size:180px 130px}
+#portada::before{content:"";position:absolute;z-index:1;top:-20%;left:50%;width:70vmax;height:100%;margin-left:-35vmax;background:conic-gradient(from 160deg at 50% 0,transparent,rgba(255,220,130,.28) 20deg,transparent 40deg);transform-origin:50% 0;pointer-events:none}
+@media screen and (prefers-reduced-motion:no-preference){main h2{animation:veta 4s linear infinite}header::before{animation:cielo 3s ease-in-out infinite alternate}#portada::before{animation:linterna 4s ease-in-out infinite alternate}section:not([hidden]){animation:entra .6s both}}
+@keyframes veta{from{background-position:100% 0,0 0}to{background-position:-50% 0,0 0}}@keyframes cielo{from{opacity:.25}to{opacity:1}}@keyframes linterna{from{transform:rotate(-18deg)}to{transform:rotate(18deg)}}
+</style></head><body>
+<div id="portada"><svg class="socavon" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<rect width="400" height="700" fill="#3b271b"/><path d="M0 0L90 60 40 170 0 210ZM400 0L300 70 370 190 400 230ZM0 700L60 540 0 430ZM400 700L330 560 400 420Z" fill="#24170f"/>
+<path d="M30 700V230Q200 40 370 230V700Z" fill="#1d120b"/><path d="M90 610V290Q200 170 310 290V610Z" fill="#0e0805"/><path d="M150 500V350Q200 290 250 350V500Z" fill="#c98a2c" opacity=".55"/>
+<path d="M30 700V230H370V700M90 610V290H310V610M135 540V340H265V540" fill="none" stroke="#8a5a2b" stroke-width="13"/>
+<path d="M70 700L180 500M330 700L220 500M95 655H305M125 600H275M150 555H250M165 525H235" stroke="#9aa0a4" stroke-width="5" fill="none"/>
+<filter id="roca" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".035 .06" numOctaves="4" seed="7"/><feDiffuseLighting surfaceScale="5" lighting-color="#d9a878"><feDistantLight azimuth="235" elevation="45"/></feDiffuseLighting></filter>
+<rect width="400" height="700" filter="url(#roca)" style="mix-blend-mode:multiply" opacity=".75"/>
+<g class="vagon"><path d="M-52-55L-30-78-8-62 10-82 34-60 52-55Z" fill="#d9a233"/><path d="M-64-55H64L48 8H-48Z" fill="#6d7378" stroke="#2b2e31" stroke-width="5"/><path d="M-58-32H58" stroke="#a9623a" stroke-width="5"/><circle cx="-34" cy="16" r="14" fill="#191919" stroke="#8d8d8d" stroke-width="4"/><circle cx="34" cy="16" r="14" fill="#191919" stroke="#8d8d8d" stroke-width="4"/></g>
+<g class="farol" fill="#ffd35a"><circle cx="52" cy="290" r="11"/><circle cx="348" cy="290" r="11"/><circle cx="105" cy="340" r="7"/><circle cx="295" cy="340" r="7"/></g>
+<path d="M20 660l20-35 25 12 18 30ZM325 668l22-42 20 10 18-18 12 50Z" fill="#e8ad2e"/></svg><h2>Consultas de Concesiones Mineras <span class="jefe">Contreras</span></h2><p>Áreas, situación y pasos para pedirlas</p><button id="entrar">Entrar a la mina</button></div>
+
+<header><div class="w"><h1>Consultas de Concesiones Mineras <span class="jefe">Contreras</span></h1><p>Qué áreas seguimos, en qué situación está cada una y qué falta hacer.</p><div class="tot" id="tot">Cargando…</div></div>
+<svg viewBox="0 0 860 190" role="img" aria-label="Cerro con bocamina y carrito cargado de mineral">
+<path d="M0 190V120L130 40L240 115L390 10L560 130L690 55L860 140V190Z" fill="#5a3b2c"/><path d="M390 10L435 42L405 36L385 52L362 30Z" fill="#f3e9dc"/>
+<path d="M0 190V150L190 100L420 155L650 105L860 165V190Z" fill="#3a261d"/>
+<path d="M330 190V120Q390 70 450 120V190Z" fill="#0d0906"/><path d="M325 190V115H455V190M325 128H455" fill="none" stroke="#c98a3c" stroke-width="10"/>
+<path d="M455 184H860" stroke="#a8a29a" stroke-width="5"/>
+<g class="carro"><path class="oro" d="M520 138l18-20 18 12 16-20 22 22 14-8 10 14Z" fill="#f4c455"/><path d="M505 138H630L612 170H523Z" fill="#8c9298"/>
+<circle class="rueda" cx="535" cy="174" r="10" fill="#111" stroke="#ccc" stroke-width="3"/><circle class="rueda" cx="600" cy="174" r="10" fill="#111" stroke="#ccc" stroke-width="3"/>
+</g></svg></header><div class="cinta"></div><nav aria-label="Secciones"><a href="#resumen-general">1. Resumen</a><a href="#areas">2. Áreas</a><a href="#tramite">3. Cómo pedir</a><a href="#consultas">4. Consultas</a></nav>
+<main class="w">
+<section data-p="resumen-general"><p id="resumen" hidden></p><p class="mut">Datos de demostración: reemplázalos por información verificada en INGEMMET antes de tomar decisiones.</p>
+<h2>Cuánto terreno hay en cada situación</h2><div class="bar" id="bar"></div><div class="leg" id="leg"></div>
+<h2>Próximas acciones</h2><div id="agenda"></div>
+<p><a id="wa" target="_blank" rel="noopener">Enviar resumen por WhatsApp</a></p>
+</section>
+<section data-p="areas" hidden><h2>Detalle de cada área</h2>
+<div class="tools"><input id="q" placeholder="Buscar nombre, código o lugar" aria-label="Buscar"><select id="f" aria-label="Filtrar"><option value="">Todas las situaciones</option></select><button id="new">Agregar área</button><button id="export">Descargar respaldo</button><button id="reset">Restaurar ejemplos</button></div>
+<div id="list"></div>
+</section>
+<section data-p="tramite" hidden><h2>El camino para pedir un área</h2>
+<ol>
+<li>Confirmar en INGEMMET que el área fue publicada como de libre denunciabilidad. Que figure como extinguida no basta.</li>
+<li>Esperar la fecha habilitada: en general, desde el primer día hábil después de vencido el mes siguiente a la publicación.</li>
+<li>Pagar el derecho de vigencia (régimen general: US$ 3 por hectárea al año) y el derecho de trámite. Confirmar el monto del trámite antes de pagar, porque las fuentes difieren.</li>
+<li>Presentar el formato de petitorio con las coordenadas de las cuadrículas.</li>
+<li>Publicar los avisos y, si no hay oposición, recibir el título.</li>
+</ol>
+<p><a href="https://www.gob.pe/institucion/ingemmet/pages/52908-solicitar-petitorio-de-concesion-minera" target="_blank" rel="noopener">Ver la guía oficial de INGEMMET</a></p>
+<h2>Avance para presentar un petitorio</h2>
+<div class="dec" id="chk"><progress id="pg" max="6" value="0" style="width:100%" aria-label="Avance"></progress>
+<label><input type="checkbox"> Confirmar que el área está publicada como libre</label><br><label><input type="checkbox"> Definir las coordenadas UTM de las cuadrículas</label><br><label><input type="checkbox"> Tener DNI o ficha RUC</label><br><label><input type="checkbox"> Pagar el derecho de vigencia</label><br><label><input type="checkbox"> Pagar el derecho de trámite</label><br><label><input type="checkbox"> Firmar el formato y la declaración de compromiso previo</label></div>
+<div class="calc"><label for="r">Calcula la vigencia: mueve para elegir las hectáreas</label><input id="r" type="range" min="100" max="1000" step="100" value="100"><b id="res" aria-live="polite"></b><span>Régimen general, por año. No incluye el derecho de trámite.</span></div>
+</section>
+<section data-p="consultas" hidden><h2>INGEMMET: dónde consultar</h2>
+<p>Es el Instituto Geológico, Minero y Metalúrgico. Tramita petitorios, lleva el Catastro Minero y administra el derecho de vigencia.</p>
+<div class="ing">
+<a href="https://www.gob.pe/7654" target="_blank" rel="noopener"><b>Consultar un derecho minero</b>Datos de una concesión en el sistema SIDEMCAT.</a>
+<a href="https://www.gob.pe/institucion/ingemmet/informes-publicaciones" target="_blank" rel="noopener"><b>Publicaciones</b>Listados de áreas extinguidas y de libre denunciabilidad. Las áreas se ven en el visor GEOCATMIN.</a>
+<a href="https://www.gob.pe/106585" target="_blank" rel="noopener"><b>Casilla electrónica</b>Aquí llegan las notificaciones oficiales.</a>
+<a href="https://www.gob.pe/institucion/ingemmet/colecciones/4949-padron-minero-nacional" target="_blank" rel="noopener"><b>Padrón Minero Nacional</b>Relación de derechos mineros y montos a pagar.</a>
+</div>
+<p class="mut">Esta app es un registro propio, no una página oficial de INGEMMET.</p>
+<h2>Palabras clave</h2>
+<details><summary>Ver significados</summary><p><b>Cuadrícula:</b> cuadrado de terreno de 100 hectáreas.</p><p><b>Libre denunciabilidad:</b> publicación que avisa que un área se puede volver a pedir.</p><p><b>Derecho de vigencia:</b> pago anual para mantener el derecho minero.</p><p><b>Petitorio:</b> solicitud para obtener una concesión.</p></details>
+<p class="mut">Cada cuadro de color equivale a 100 hectáreas. La información se actualiza a mano y debe confirmarse en INGEMMET.</p>
+</section>
+</main><dialog id="dlg"></dialog>
+<script>
+const E={"Por revisar":["#7b8a94","Falta comprobar su situación."],
+"Extinguida, sin aviso de libre denunciabilidad":["#d97706","El derecho anterior terminó, pero todavía no se puede pedir: falta que se publique como libre."],
+"Libre para peticionar":["#15935b","Se puede presentar un petitorio."],
+"Petitorio presentado":["#2b7fc4","La solicitud está en trámite."],
+"Titulada":["#b58a00","La concesión ya fue otorgada."],
+"De un tercero":["#b4443c","Pertenece a otra empresa o persona; sirve como referencia de colindancia."]};
+const F=[["nombre","Nombre"],["codigo","Código"],["titular","Titular registrado"],["ha","Hectáreas","number"],["sustancia","Sustancia"],["lugar","Ubicación"],["estado","Situación"],["extincion","Fecha de extinción","date"],["accion","Próxima acción"],["fecha","Fecha límite","date"],["notas","Notas"]];
+let col,data=[
+ {nombre:"Contreras 1",codigo:"01-00001",titular:"Sin titular registrado",ha:300,sustancia:"Cobre",lugar:"Ancash - Bolognesi",estado:"Libre para peticionar",accion:"Confirmar el libre denunciabilidad en GEOCATMIN",fecha:"2027-01-31",notas:"Área de referencia. Confirma la vigencia antes de presentar el petitorio."},
+ {nombre:"Contreras 2",codigo:"01-00002",titular:"Sin titular registrado",ha:500,sustancia:"Oro",lugar:"La Libertad - Sánchez Carrión",estado:"Extinguida, sin aviso de libre denunciabilidad",accion:"Esperar la publicación oficial",fecha:"2027-02-15",notas:"Extinción registrada; verificar si ya existe publicación de libre denunciabilidad."},
+ {nombre:"Contreras Norte",codigo:"01-00003",titular:"Sin titular registrado",ha:200,sustancia:"Polimetálicos",lugar:"Huánuco - Huamalíes",estado:"Por revisar",accion:"Consultar el estado actual en SIDEMCAT",fecha:"2027-01-20",notas:"Situación pendiente de comprobación."},
+ {nombre:"Contreras Sur",codigo:"01-00004",titular:"Referencia de colindancia",ha:400,sustancia:"Plata",lugar:"Cajamarca - Hualgayoc",estado:"De un tercero",accion:"Verificar colindancias",fecha:"",notas:"No solicitar esta área sin confirmar sus límites y titular actual."}
+],owner=false;const $=i=>document.getElementById(i);
+const STORAGE_KEY="concesiones-contreras-v1",ejemplo=data.map(d=>({...d}));
+try{const guardado=JSON.parse(localStorage.getItem(STORAGE_KEY));if(Array.isArray(guardado)&&guardado.every(d=>d&&typeof d==="object"&&!Array.isArray(d)))data=guardado}catch{}
+data.forEach((d,i)=>{if(!d.id)d.id="area-"+(i+1)});
+const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const dia=s=>s?s.split("-").reverse().join("/"):"";const n=x=>x.toLocaleString("es-PE");
+const color=s=>(E[s]||E["Por revisar"])[0];
+function guardar(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(data))}catch{alert("No se pudo guardar en este navegador. Descarga un respaldo para conservar los cambios.")}}
+Object.keys(E).forEach(s=>$("f").append(new Option(s,s)));
+function render(){
+ const sum=a=>a.reduce((s,d)=>s+(+d.ha||0),0),all=sum(data);
+ $("tot").replaceChildren(...[[data.length,"áreas en seguimiento"],[n(all),"hectáreas registradas"],[data.filter(d=>d.estado==="Libre para peticionar").length,"libres para pedir hoy"]].map(([v,t])=>{const d=el("div");d.append(el("b",v),el("span",t));return d}));
+ const libres=data.filter(d=>d.estado==="Libre para peticionar").length,esp=data.filter(d=>d.estado.startsWith("Extinguida")).length;
+ $("resumen").hidden=false;$("resumen").textContent="En pocas palabras: "+libres+" área(s) se pueden pedir hoy y "+esp+" está(n) extinguida(s), a la espera de publicarse como libre(s).";
+ const pendientes=data.filter(d=>d.accion).sort((a,b)=>(a.fecha||"9999").localeCompare(b.fecha||"9999")).slice(0,5);
+ $("agenda").replaceChildren(...(pendientes.length?pendientes.map(d=>{const x=el("article");x.style.setProperty("--c",color(d.estado));x.append(el("b",d.nombre),el("p",d.accion),el("span",d.fecha?"Fecha límite: "+dia(d.fecha):"Sin fecha límite","mut"));return x}):[el("p","No hay acciones pendientes.")]));
+ $("wa").href="https://wa.me/?text="+encodeURIComponent("Resumen de concesiones Contreras: "+libres+" área(s) libres para peticionar; "+esp+" extinguida(s) pendientes de publicación. Verifica los datos en INGEMMET.");
+ $("bar").replaceChildren();$("leg").replaceChildren();
+ Object.keys(E).forEach(k=>{const g=data.filter(d=>d.estado===k);if(!g.length)return;const h=sum(g);
+  const s=el("span");s.style.cssText="background:"+color(k)+";width:"+(all?h/all*100:0)+"%";$("bar").append(s);
+  const l=el("span"),i=el("i");l.style.setProperty("--c",color(k));l.append(i,k+": "+(h?n(h)+" ha":"sin área registrada"));$("leg").append(l)});
+ const q=$("q").value.toLowerCase(),f=$("f").value;
+ const rows=data.filter(d=>(!f||d.estado===f)&&[d.nombre,d.codigo,d.lugar,d.titular].join(" ").toLowerCase().includes(q)).sort((a,b)=>(+b.ha||0)-(+a.ha||0));
+ $("list").replaceChildren(...rows.map(d=>{
+  const a=el("article"),h=el("div",null,"head"),t=el("div"),g=el("div",null,"grid"),dl=el("dl");a.style.setProperty("--c",color(d.estado));
+  t.append(el("h3",d.nombre),el("span",d.estado,"tag"));for(let k=0;k<Math.min(Math.ceil((+d.ha||0)/100),50);k++)g.append(el("i"));h.append(t,g);
+  [["Código",d.codigo],["Área",d.ha&&n(+d.ha)+" ha"],["Sustancia",d.sustancia],["Ubicación",d.lugar],["Titular registrado",d.titular],["Extinguida el",dia(d.extincion)],["Vigencia estimada al año",d.estado!=="De un tercero"&&d.ha&&"US$ "+n(d.ha*3)]].forEach(([k,v])=>{if(!v)return;const x=el("div");x.append(el("dt",k),el("dd",v));dl.append(x)});
+  const V={"Por revisar":"Falta revisar","Extinguida, sin aviso de libre denunciabilidad":"Todavía no se puede pedir","Libre para peticionar":"Se puede pedir","Petitorio presentado":"En trámite","Titulada":"Concesión otorgada","De un tercero":"Tiene otro titular"};
+  a.append(h,el("p",V[d.estado]||V["Por revisar"],"ver"),el("p",(E[d.estado]||E["Por revisar"])[1]),dl);
+  if(d.accion)a.append(el("p","Siguiente paso: "+d.accion+(d.fecha?" (antes del "+dia(d.fecha)+")":""),"sig"));
+  if(d.notas)a.append(el("p",d.notas,"mut"));
+  const b=el("button","Editar");b.onclick=()=>edit(d);a.append(b);return a}));
+ if(!rows.length)$("list").append(el("p","No hay áreas para mostrar.","mut"));
+}
+function edit(d){
+ const dg=$("dlg"),v={};dg.replaceChildren(el("h3",d.id?"Editar concesión":"Nueva concesión"));
+ F.forEach(([k,t,type])=>{const l=el("label",t);let c;if(k==="estado"){c=el("select");Object.keys(E).forEach(s=>c.append(new Option(s,s)))}else if(k==="notas")c=el("textarea");else{c=el("input");c.type=type||"text"}
+  c.value=d[k]||(k==="estado"?"Por revisar":"");v[k]=c;l.append(c);dg.append(l)});
+ const err=el("p"),s=el("button","Guardar"),x=el("button","Cancelar");
+ s.onclick=()=>{if(!v.nombre.value.trim()){err.textContent="Escribe el nombre para guardar.";return}
+  const o={id:d.id||"c"+Date.now()};F.forEach(([k])=>o[k]=v[k].value.trim());const i=data.findIndex(x=>x.id===o.id);if(i<0)data.push(o);else data[i]=o;guardar();render();dg.close()};
+ x.onclick=()=>dg.close();dg.append(err,s," ",x);
+ if(d.id){const r=el("button","Borrar");r.onclick=()=>{if(r.textContent==="Borrar"){r.textContent="Confirmar borrado";return}data=data.filter(x=>x.id!==d.id);guardar();render();dg.close()};dg.append(" ",r)}
+ dg.showModal();
+}
+const calc=()=>$("res").textContent=n(+$("r").value)+" ha = US$ "+n($("r").value*3);$("r").oninput=calc;calc();
+const cj=[...document.querySelectorAll("#chk input")];let hecho=[];try{hecho=JSON.parse(localStorage.getItem("chk"))||[]}catch(e){}
+const avance=()=>{$("pg").value=cj.filter(c=>c.checked).length;try{localStorage.setItem("chk",JSON.stringify(cj.map(c=>c.checked)))}catch(e){}};
+cj.forEach((c,i)=>{c.checked=!!hecho[i];c.onchange=avance});avance();
+$("entrar").onclick=()=>$("portada").classList.add("fuera");
+$("q").oninput=$("f").onchange=render;$("new").onclick=()=>edit({});
+$("reset").onclick=()=>{if(!confirm("¿Restaurar las áreas de ejemplo? Se reemplazarán tus datos actuales."))return;data=ejemplo.map((d,i)=>({...d,id:"area-"+(i+1)}));guardar();render()};
+$("export").onclick=()=>{const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=el("a");a.href=url;a.download="concesiones-contreras.json";a.click();URL.revokeObjectURL(url)};
+render();
+const ojo="IntersectionObserver"in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("ya");ojo.unobserve(e.target)}}),{threshold:.08}):null;
+function animar(){if(!ojo)return;document.querySelectorAll("main h2,main article,.dec,.ing a,details,ol li,.calc,#resumen,.bar").forEach(e=>{if(!e.classList.contains("ve")){e.classList.add("ve");ojo.observe(e)}})}
+new MutationObserver(animar).observe(document.getElementById("list"),{childList:true});animar();
+const sec=[...document.querySelectorAll("section[data-p]")];
+function ver(){const h=location.hash.slice(1),k=sec.some(x=>x.dataset.p===h)?h:"resumen-general";sec.forEach(x=>x.hidden=x.dataset.p!==k);document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+k?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"))}
+addEventListener("hashchange",()=>{ver();document.querySelector("nav").scrollIntoView()});ver();
+</script></body></html>
